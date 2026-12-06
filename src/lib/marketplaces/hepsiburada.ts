@@ -33,7 +33,7 @@ export class HepsiburadaClient implements MarketplaceClient {
   ) {
     if (!credentials.apiSecret) throw new MarketplaceError("Hepsiburada Secret Key eksik");
     this.auth = "Basic " + Buffer.from(`${merchantId}:${credentials.apiSecret}`).toString("base64");
-    this.ua = credentials.username || "dropship-panel";
+    this.ua = credentials.username || "tedarika";
     const sit = environment === "stage" ? "-sit" : "";
     this.listingBase = `https://listing-external${sit}.hepsiburada.com`;
     this.orderBase = `https://oms-external${sit}.hepsiburada.com`;

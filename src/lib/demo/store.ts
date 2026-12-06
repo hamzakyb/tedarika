@@ -1,7 +1,7 @@
 import { CATALOG, CATALOG_B, INITIAL_COUNT, VARIANT_INDEXES, imageFor, type CatalogItem } from "./catalog";
 
 export const DEMO_USER_ID = "00000000-0000-4000-8000-000000000001";
-export const DEMO_EMAIL = "demo@dropship.local";
+export const DEMO_EMAIL = "demo@tedarika.local";
 
 export function isDemo() {
   return process.env.DEMO_MODE === "1" || process.env.NEXT_PUBLIC_DEMO_MODE === "1";

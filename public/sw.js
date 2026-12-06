@@ -1,5 +1,5 @@
-/* Dropship Panel servis çalışanı: ağ öncelikli, bağlantı yoksa çevrimdışı sayfası. */
-const CACHE = "dropship-v1";
+/* Tedarika servis çalışanı: ağ öncelikli, bağlantı yoksa çevrimdışı sayfası. */
+const CACHE = "tedarika-v1";
 const OFFLINE = "/offline";
 
 self.addEventListener("install", (event) => {

@@ -354,12 +354,12 @@ function QuickActions({ onClose }: { onClose: () => void }) {
 
 export function Brand() {
   return (
-    <Link href="/" className="group flex items-center gap-2.5" title="Dropship Panel">
+    <Link href="/" className="group flex items-center gap-2.5" title="Tedarika">
       <span className="relative flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-gradient-to-br from-zinc-900 to-zinc-700 shadow-md ring-1 ring-black/10">
         <LogoCube size={22} />
       </span>
       <span className="overflow-hidden whitespace-nowrap leading-tight transition-opacity duration-200 collapsed:w-0 collapsed:opacity-0">
-        <span className="block text-sm font-semibold text-zinc-900">Dropship Panel</span>
+        <span className="block text-sm font-semibold text-zinc-900">Tedarika</span>
         <span className="block text-[11px] text-zinc-500">Pazaryeri yönetimi</span>
       </span>
     </Link>

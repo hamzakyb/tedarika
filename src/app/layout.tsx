@@ -18,9 +18,9 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Dropship Panel",
-  description: "Trendyol ve pazaryerleri için dropshipping yönetim paneli",
-  appleWebApp: { capable: true, title: "Dropship", statusBarStyle: "black-translucent" },
+  title: { default: "Tedarika", template: "%s · Tedarika" },
+  description: "Trendyol ve pazaryerleri için dropshipping yönetim merkezi",
+  appleWebApp: { capable: true, title: "Tedarika", statusBarStyle: "black-translucent" },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

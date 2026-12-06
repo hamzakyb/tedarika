@@ -30,7 +30,7 @@ export async function downloadFeed(url: string): Promise<string> {
     throw new Error("Feed adresi http veya https olmalı");
   }
   const res = await fetch(parsed, {
-    headers: { "User-Agent": "DropshipPanel/1.0", Accept: "*/*" },
+    headers: { "User-Agent": "Tedarika/1.0", Accept: "*/*" },
     signal: AbortSignal.timeout(120_000),
     cache: "no-store",
   });

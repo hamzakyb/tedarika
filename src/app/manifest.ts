@@ -2,9 +2,9 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Dropship Panel",
-    short_name: "Dropship",
-    description: "Trendyol ve pazaryerleri için dropshipping yönetim paneli",
+    name: "Tedarika",
+    short_name: "Tedarika",
+    description: "Trendyol ve pazaryerleri için dropshipping yönetim merkezi",
     start_url: "/",
     scope: "/",
     display: "standalone",

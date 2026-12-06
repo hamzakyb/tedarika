@@ -93,7 +93,7 @@ export class N11Client implements MarketplaceClient {
         method: "POST",
         body: JSON.stringify({
           payload: {
-            integrator: "DropshipPanel",
+            integrator: "Tedarika",
             skus: group.map((i) => ({
               stockCode: i.barcode,
               quantity: i.quantity,

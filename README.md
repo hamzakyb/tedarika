@@ -1,6 +1,10 @@
-# Dropship Panel
+<p align="center"><img src="docs/logo.png" width="96" alt="Tedarika logosu"></p>
 
-**Trendyol, Hepsiburada ve n11 için dropshipping yönetim paneli.** Tedarikçi feed'inden ürünleri çeker, fiyatı kârınıza göre hesaplar, pazaryerine ilan açar, fiyat/stoğu otomatik günceller ve gelen siparişleri tedarikçiye iletmenizi kolaylaştırır.
+<h1 align="center">Tedarika</h1>
+
+<p align="center"><b>Pazaryeri dropshipping merkezi</b> — Trendyol, Hepsiburada ve n11 için tek panel.</p>
+
+**Tedarika**, dropshipping satıcıları için bir yönetim panelidir. Tedarikçi feed'inden ürünleri çeker, fiyatı kârınıza göre hesaplar, pazaryerine ilan açar, fiyat/stoğu otomatik günceller ve gelen siparişleri tedarikçiye iletmenizi kolaylaştırır.
 
 ![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=next.js) ![React](https://img.shields.io/badge/React-19-61dafb?logo=react&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-Postgres%20%2B%20Auth-3ecf8e?logo=supabase&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-4-38bdf8?logo=tailwindcss&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6?logo=typescript&logoColor=white)
 

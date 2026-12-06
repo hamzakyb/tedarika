@@ -17,7 +17,7 @@ export default function LoginPage() {
       <section className="hidden flex-col justify-between bg-[#141416] p-12 text-white lg:flex">
         <div className="flex items-center gap-2.5">
           <span className="flex h-9 w-9 items-center justify-center rounded-lg bg-brand-600"><Package className="h-5 w-5" aria-hidden /></span>
-          <span className="font-semibold">Dropship Panel</span>
+          <span className="font-semibold">Tedarika</span>
         </div>
         <div>
           <ParcelBox size={120} className="mb-14 ml-6" />
